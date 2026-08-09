@@ -25,8 +25,8 @@ function VideoPage({ onContinue }) {
             controls
             playsInline
           >
-           <source
-  src="/VIDEOS/our-story (1).mp4"
+ <source
+  src="/VIDEOS/our-story.mp4"
   type="video/mp4"
 />
             Your browser does not support the video tag.
