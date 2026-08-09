@@ -1,0 +1,593 @@
+/* =========================================
+   PERSONAL LETTER PAGE
+========================================= */
+
+.personal-letter-page {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 30px 20px 80px;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(255, 210, 220, 0.5),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(255, 225, 235, 0.5),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #fff8fa, #fff0f4);
+
+  box-sizing: border-box;
+
+  /* IMPORTANT */
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* =========================================
+   OPENING
+========================================= */
+
+.letter-opening {
+  text-align: center;
+  animation: letterFadeIn 1s ease;
+  margin-top: 35vh;
+}
+
+.letter-heart {
+  font-size: 70px;
+  animation: letterPulse 1.2s ease-in-out infinite;
+}
+
+.letter-opening p {
+  margin-top: 20px;
+
+  font-family: Georgia, serif;
+  font-size: 18px;
+
+  color: #8b5364;
+  letter-spacing: 1px;
+}
+
+
+/* =========================================
+   LETTER CARD
+========================================= */
+
+.letter-card {
+  width: min(700px, 94%);
+
+  /* IMPORTANT:
+     Let the card grow naturally with content */
+  height: auto;
+  min-height: auto;
+
+  padding: 45px 50px;
+
+  margin: 20px auto 80px;
+
+  position: relative;
+
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.95),
+      rgba(255, 249, 250, 0.98)
+    );
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 20px 60px rgba(120, 50, 70, 0.15),
+    0 4px 15px rgba(120, 50, 70, 0.08);
+
+  border: 1px solid rgba(190, 120, 140, 0.18);
+
+  animation: letterCardIn 1s ease;
+
+  box-sizing: border-box;
+
+  /* IMPORTANT */
+  overflow: visible;
+}
+
+
+/* =========================================
+   DECORATION
+========================================= */
+
+.letter-decoration {
+  position: absolute;
+
+  top: 18px;
+  right: 25px;
+
+  font-size: 32px;
+
+  color: #d98b9e;
+
+  transform: rotate(15deg);
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.letter-small-title {
+  text-align: center;
+
+  margin: 0;
+
+  font-family: Georgia, serif;
+
+  font-size: 14px;
+
+  color: #a66b7b;
+
+  letter-spacing: 2px;
+}
+
+.letter-card h1 {
+  margin: 8px 0 15px;
+
+  text-align: center;
+
+  font-family: Georgia, serif;
+
+  font-size: 36px;
+
+  font-weight: 500;
+
+  color: #713d4d;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.letter-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin: 20px auto 30px;
+
+  width: 70%;
+}
+
+.letter-divider span {
+  height: 1px;
+
+  flex: 1;
+
+  background: #dcb2bd;
+}
+
+.letter-divider b {
+  color: #c8798e;
+
+  font-size: 18px;
+}
+
+
+/* =========================================
+   LETTER CONTENT
+========================================= */
+
+.letter-content {
+  font-family: Georgia, "Times New Roman", serif;
+
+  color: #654651;
+
+  font-size: 17px;
+
+  line-height: 1.85;
+
+  text-align: left;
+
+  /* IMPORTANT */
+  height: auto;
+  max-height: none;
+  overflow: visible;
+}
+
+.letter-content p {
+  margin: 0 0 20px;
+}
+
+.letter-content strong {
+  color: #8d4b5e;
+}
+
+.letter-ending {
+  text-align: center;
+
+  margin-top: 30px !important;
+
+  font-size: 18px;
+}
+
+
+/* =========================================
+   SIGNATURE
+========================================= */
+
+.letter-signature {
+  margin-top: 30px;
+
+  text-align: right;
+
+  font-family: "Brush Script MT", cursive;
+
+  font-size: 20px;
+
+  line-height: 1.5;
+
+  color: #865061;
+}
+
+.letter-signature strong {
+  font-size: 25px;
+}
+
+
+/* =========================================
+   CONTINUE BUTTON
+========================================= */
+
+.letter-continue-btn {
+  display: block;
+
+  margin: 35px auto 0;
+
+  padding: 13px 30px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: linear-gradient(
+    135deg,
+    #c8798e,
+    #a95670
+  );
+
+  color: white;
+
+  font-size: 14px;
+
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(150, 70, 90, 0.2);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.letter-continue-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 25px rgba(150, 70, 90, 0.3);
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes letterFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes letterCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes letterPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .personal-letter-page {
+    width: 100%;
+
+    height: 100vh;
+    height: 100dvh;
+
+    min-height: 0;
+
+    padding: 20px 12px 80px;
+
+    align-items: flex-start;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    box-sizing: border-box;
+
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .letter-card {
+    width: 100%;
+
+    height: auto;
+    min-height: 0;
+
+    margin: 15px 0 60px;
+
+    padding: 35px 25px;
+
+    overflow: visible;
+  }
+
+  .letter-card h1 {
+    font-size: 30px;
+  }
+
+  .letter-content {
+    font-size: 16px;
+    line-height: 1.75;
+
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .letter-divider {
+    width: 90%;
+  }
+
+  .letter-decoration {
+    right: 15px;
+  }
+
+  .letter-continue-btn {
+    margin-bottom: 20px;
+  }
+}
+
+/* =========================================
+   LOGOUT MODAL
+========================================= */
+
+.logout-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  background: rgba(70, 30, 45, 0.45);
+
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  z-index: 99999;
+
+  animation: modalOverlayIn 0.3s ease;
+}
+
+.logout-modal {
+  width: min(420px, 90%);
+
+  padding: 35px 30px;
+
+  text-align: center;
+
+  background: linear-gradient(
+    145deg,
+    #fffafb,
+    #fff0f4
+  );
+
+  border-radius: 24px;
+
+  border: 1px solid rgba(200, 120, 142, 0.25);
+
+  box-shadow:
+    0 25px 70px rgba(80, 30, 50, 0.3);
+
+  box-sizing: border-box;
+
+  animation: logoutModalIn 0.4s ease;
+}
+
+.logout-modal-heart {
+  font-size: 45px;
+  margin-bottom: 10px;
+
+  animation: modalHeartPop 0.6s ease;
+}
+
+.logout-modal h2 {
+  margin: 5px 0 15px;
+
+  font-family: Georgia, serif;
+
+  font-size: 28px;
+
+  font-weight: 600;
+
+  color: #713d4d;
+}
+
+.logout-modal p {
+  margin: 0 auto 25px;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 17px;
+
+  line-height: 1.7;
+
+  color: #654651;
+}
+
+.logout-modal-btn {
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: linear-gradient(
+    135deg,
+    #c8798e,
+    #a95670
+  );
+
+  color: white;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 18px rgba(150, 70, 90, 0.25);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.logout-modal-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 22px rgba(150, 70, 90, 0.35);
+}
+
+
+/* =========================================
+   MODAL ANIMATIONS
+========================================= */
+
+@keyframes modalOverlayIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes logoutModalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes modalHeartPop {
+  0% {
+    transform: scale(0);
+  }
+
+  70% {
+    transform: scale(1.15);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+/* =========================================
+   MOBILE MODAL
+========================================= */
+
+@media (max-width: 600px) {
+
+  .logout-modal {
+    width: 92%;
+
+    padding: 30px 22px;
+
+    border-radius: 22px;
+  }
+
+  .logout-modal-heart {
+    font-size: 40px;
+  }
+
+  .logout-modal h2 {
+    font-size: 25px;
+  }
+
+  .logout-modal p {
+    font-size: 16px;
+  }
+
+  .logout-modal-btn {
+    padding: 12px 20px;
+  }
+}
